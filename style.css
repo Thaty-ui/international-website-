@@ -1,0 +1,309 @@
+/* --- GENERAL --- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    line-height: 1.6;
+}
+
+/* --- NAVIGATION --- */
+nav {
+    background: #0b3d91;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    flex-wrap: wrap;
+}
+
+nav h2 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+nav div {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    padding: 5px 0;
+}
+
+nav a:hover {
+    color: #ffd700;
+    transform: scale(1.05);
+}
+
+/* --- SECTIONS --- */
+section {
+    padding: 40px 20px;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 1s forwards;
+}
+
+section:nth-of-type(1) {
+    animation-delay: 0.2s;
+}
+section:nth-of-type(2) {
+    animation-delay: 0.4s;
+}
+section:nth-of-type(3) {
+    animation-delay: 0.6s;
+}
+section:nth-of-type(4) {
+    animation-delay: 0.8s;
+}
+section:nth-of-type(5) {
+    animation-delay: 1s;
+}
+section:nth-of-type(6) {
+    animation-delay: 1.2s;
+}
+
+/* --- HERO SECTION (if used) --- */
+.hero {
+    background: linear-gradient(to right, #0b3d91, #1e90ff);
+    color: white;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+/* --- IMAGE & CARD CONTAINERS --- */
+.images, 
+.gallery, 
+.products-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* --- CARD DESIGN (Reusable for all pages) --- */
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    width: 250px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    margin: 10px 0 5px;
+    color: #0b3d91;
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: #555;
+    margin: 5px 0;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* --- PRODUCTS SECTION (if using separate class) --- */
+.products-section .card {
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    width: 250px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    text-align: center;
+}
+
+.products-section .card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.products-section .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* --- LISTS (for markets, partners, services) --- */
+section ul {
+    display: inline-block;
+    text-align: left;
+    background: white;
+    padding: 20px 40px;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+section li {
+    margin: 8px 0;
+    font-size: 1rem;
+}
+
+section li a {
+    color: #0b3d91;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+section li a:hover {
+    color: #ffd700;
+    text-decoration: underline;
+}
+
+/* --- FORMS (Contact Page) --- */
+form {
+    display: inline-block;
+    text-align: left;
+    max-width: 400px;
+    width: 100%;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+form input, 
+form textarea, 
+form button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+form input:focus, 
+form textarea:focus {
+    outline: none;
+    border-color: #0b3d91;
+    box-shadow: 0 0 5px rgba(11, 61, 145, 0.3);
+}
+
+form button {
+    background: #0b3d91;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+form button:hover {
+    background: #1e90ff;
+    transform: translateY(-2px);
+}
+
+/* --- MAP (Contact Page) --- */
+iframe {
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 100%;
+}
+
+/* --- VIDEO SECTION --- */
+video, 
+iframe[src*="youtube"] {
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    max-width: 100%;
+}
+
+/* --- FOOTER --- */
+footer {
+    background: #0b3d91;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* --- ANIMATIONS --- */
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* --- RESPONSIVE DESIGN --- */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    nav div {
+        margin-top: 10px;
+        justify-content: center;
+    }
+    
+    nav a {
+        margin: 5px 8px;
+    }
+    
+    .card, 
+    .products-section .card {
+        width: 220px;
+    }
+    
+    section {
+        padding: 30px 15px;
+    }
+    
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .card, 
+    .products-section .card {
+        width: 100%;
+        max-width: 280px;
+    }
+    
+    section ul {
+        padding: 15px 25px;
+    }
+    
+    form {
+        width: 90%;
+    }
+}
+
+/* --- BONUS: SCROLL ANIMATION (optional) --- */
+html {
+    scroll-behavior: smooth;
+}
+
